@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_delivery_volts_reports" inherit_id="stock.report_delivery_document">
+        <xpath expr="//div[hasclass('page')]/table" position="before">
+            <div class="row mt32 mb32">
+                <div t-if="o.sale_id and o.sale_id.client_order_ref" class="col-auto" name="div_client_order_ref">
+                    <strong>Référence client:</strong>
+                    <p t-field="o.sale_id.client_order_ref"/>
+                </div>
+            </div>
+        </xpath>
+<!--        <xpath expr="//th[@name='th_sm_product']" position="replace">-->
+<!--            <th name="th_sm_ref">-->
+<!--                <strong>Référence</strong>-->
+<!--            </th>-->
+<!--            <th name="th_sm_product">-->
+<!--                <strong>Produit</strong>-->
+<!--            </th>-->
+<!--        </xpath>-->
+<!--        <xpath expr="//th[@name='th_sml_product']" position="replace">-->
+<!--            <th name="th_sml_ref">-->
+<!--                <strong>Référence</strong>-->
+<!--            </th>-->
+<!--            <th name="th_sml_product">-->
+<!--                <strong>Produit</strong>-->
+<!--            </th>-->
+<!--        </xpath>-->
+<!--        <xpath expr="//th[@name='th_sb_product']" position="replace">-->
+<!--            <th name="th_sb_ref">-->
+<!--                <strong>Référence</strong>-->
+<!--            </th>-->
+<!--            <th name="th_sb_product">-->
+<!--                <strong>Produit</strong>-->
+<!--            </th>-->
+<!--        </xpath>-->
+<!--        <xpath expr="//tr[@t-as='bo_line']/td[1]/span" position="replace">-->
+<!--            <span t-field="bo_line.product_id.name"/>-->
+<!--        </xpath>-->
+<!--        <xpath expr="//tr[@t-as='bo_line']/td[1]" position="before">-->
+<!--            <td class="w-auto">-->
+<!--                <span t-field="bo_line.product_id.customer_code"/>-->
+<!--            </td>-->
+<!--        </xpath>-->
+<!--        <xpath expr="//tr[@t-as='move']/td[1]" position="replace">-->
+<!--            <td>-->
+<!--                <span t-field="move.product_id.customer_code"/>-->
+<!--            </td>-->
+<!--            <td>-->
+<!--                <span t-field="move.product_id.name"/>-->
+<!--                <p t-if="move.description_picking != move.product_id.name">-->
+<!--                    <span t-field="move.description_picking"/>-->
+<!--                </p>-->
+<!--            </td>-->
+<!--        </xpath>-->
+    </template>
+<!--    <template id="stock_report_delivery_has_serial_move_line_ref" inherit_id="stock.stock_report_delivery_has_serial_move_line">-->
+<!--        <xpath expr="//td[1]/span" position="replace">-->
+<!--            <span t-field="move_line.product_id.name"/>-->
+<!--        </xpath>-->
+<!--        <xpath expr="//td[1]" position="before">-->
+<!--            <span t-field="move_line.product_id.customer_code"/>-->
+<!--        </xpath>-->
+<!--    </template>-->
+<!--    <template id="stock_report_delivery_aggregated_move_lines_ref" inherit_id="stock.stock_report_delivery_aggregated_move_lines">-->
+<!--        <xpath expr="//tr/td[1]" position="before">-->
+<!--            <td><span t-esc="aggregated_lines[line]['customer_code']"/></td>-->
+<!--        </xpath>-->
+<!--        <xpath expr="//tr/td[2]/span" position="replace">-->
+<!--            <span t-esc="aggregated_lines[line]['name_product']"/>-->
+<!--        </xpath>-->
+<!--    </template>-->
+</odoo>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Pick invoices wizard -->
+    <record id="account_payment_pick_invoices_wizard_view" model="ir.ui.view">
+        <field name="name">Pick invoices</field>
+        <field name="model">account.payment.pick.invoices</field>
+        <field name="arch" type="xml">
+            <form string="Pick invoices">
+                <!-- payment_id.str_child_partner_list -->
+                <group>
+                    <field invisible="1" name="payment_id"/>
+                    <field invisible="1" name="partner_id"/>
+                    <field invisible="1" name="str_child_partner_list"/>
+                    <field invisible="1" name="rel_child_partner_ids"/>
+                    <field invisible="1" name="type_invoice"/>
+                    <field invisible="1" name="type_refund"/>
+                    <field domain="[('partner_id', 'in', rel_child_partner_ids), ('state', '=', 'posted'), ('payment_state', 'in', ['not_paid','partial']),('move_type', 'in', [type_invoice,type_refund])]" name="invoice_ids"/>
+                </group>
+                <footer>
+                    <button class="btn-primary" name="edit_invoice_ids" string="Pick Invoices" type="object"/>
+                    <button class="btn-default" special="cancel" string="Cancel"/>
+                </footer>
+            </form></field>
+    </record>
+    <record id="account_payment_pick_invoices_wizard_action" model="ir.actions.act_window">
+        <field name="name">Pick Invoices</field>
+        <field name="res_model">account.payment.pick.invoices</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+    <record id="vtm2_view_account_payment_form" model="ir.ui.view">
+        <field name="name">payment.cancel.form.inherit</field>
+        <field name="model">account.payment</field>
+        <field name="inherit_id" ref="account.view_account_payment_form"/>
+        <field name="arch" type="xml">
+            <!--            <xpath expr="//group/group[@name='group3']" position="after">-->
+            <xpath expr="//field[@name='partner_bank_id']" position="after">
+<!--                <group>-->
+                    <field name="move_id" required="0" string="Payment Move"/>
+                    <field name="discount_move_id"/>
+                    <field invisible="1" name="notif_partner"/>
+                    <field invisible="1" name="show_write_off"/>
+                    <field invisible="show_write_off == False" name="partial_writeoff_account_id"/>
+<!--                </group>-->
+            </xpath>
+            <xpath expr="//button[@name='action_post']" position="after">
+                <button class="oe_highlight" invisible="state != 'draft' or partial_writeoff_account_id == False" name="pay_totality" string="Confirm" type="object"/>
+                <button class="oe_stat_button" invisible="partner_id == False or state != 'draft'" name="%(e3k_advanced_payment.account_payment_pick_invoices_wizard_action)d" string="Pick Invoices" type="action"/>
+                <button invisible="state not in ['draft']" name="cancel_void" string="Void" type="object"/>
+                <button name="get_payment_notification_message_view" string="Notification" type="object"/>
+                <button invisible="1" name="correct_partial_link_invoice" string="Correction" type="object"/>
+            </xpath>
+            <xpath expr="//button[@name='action_post']" position="attributes">
+                <attribute name="invisible">state != 'draft' or partial_writeoff_account_id != False</attribute>
+            </xpath>
+            <xpath expr="//sheet/group" position="after">
+                <notebook colspan="4">
+                    <page string="Payment Lines">
+                        <field invisible="1" name="child_partner_ids"/>
+                        <field invisible="1" name="str_child_partner_list"/>
+                        <field invisible="1" name="total_partial_amount" readonly="1"/>
+                        <!--    payment_type "outbound" "inbound" -->
+                        <field invisible="payment_type not in 'outbound'" name="payment_partial_ids" readonly="state != 'draft'">
+                            <list editable="bottom">
+                                <field domain="[('partner_id', 'in', parent.str_child_partner_list), ('move_type', 'in', ['in_invoice','in_refund']), ('state', '=', 'posted'), ('payment_state', '=', 'not_paid')]" name="invoice_id"/>
+                                <field name="invoice_date"/>
+                                <field name="date_discount"/>
+                                <field name="number"/>
+                                <field name="ref"/>
+                                <field name="invoice_date_due"/>
+                                <field name="invoice_origin"/>
+                                <!--                                <field name="amount_total_signed" sum="Total"/>-->
+                                <!--                                <field name="amount_residual_signed" string="To Pay" sum="Total"/>-->
+                                <field name="amount_total" sum="Total"/>
+                                <field name="amount_residual" string="To Pay" sum="Total"/>
+                                <field invisible="1" name="done_discount_amount_invisible"/>
+                                <field invisible="1" name="done_discount_amount" sum="Discount"/>
+                                <field name="done_discount_amount_in_out_refund" sum="Discount"/>
+                                <field name="partial_payment" sum="Total"/>
+                                <field name="currency_id"/>
+                                <field name="state"/>
+                            </list></field>
+                        <!--    payment_type "outbound" "inbound" -->
+                        <field invisible="payment_type not in 'inbound'" name="payment_partial_in_ids" readonly="state != 'draft'">
+                            <list editable="bottom">
+                                <field domain="[                                                        ('move_type', 'in', ['out_invoice','out_refund']),                                                        ('state', '=', 'posted'), ('payment_state', '=', 'not_paid'),                                                        ]" name="invoice_id"/>
+                                <field name="invoice_date"/>
+                                <field name="date_discount"/>
+                                <field name="number"/>
+                                <field name="ref"/>
+                                <field name="invoice_date_due"/>
+                                <field name="invoice_origin"/>
+                                <!--                                <field name="amount_total_signed" sum="Total"/>-->
+                                <!--                                <field name="amount_residual_signed" string="To Pay" sum="Total"/>-->
+                                <field name="amount_total" sum="Total"/>
+                                <field name="amount_residual" string="To Pay" sum="Total"/>
+                                <field invisible="1" name="done_discount_amount_invisible"/>
+                                <field invisible="1" name="done_discount_amount" sum="Discount"/>
+                                <field name="done_discount_amount_in_out_refund" sum="Discount"/>
+                                <field name="partial_payment" sum="Total"/>
+                                <field name="currency_id"/>
+                                <field name="state"/>
+                            </list></field>
+                    </page>
+                </notebook>
+            </xpath></field>
+    </record>
+    <record id="vtm2_view_account_payment_tree" model="ir.ui.view">
+        <field name="name">payment.cancel.list.inherit</field>
+        <field name="model">account.payment</field>
+        <field name="inherit_id" ref="account.view_account_supplier_payment_tree"/>
+        <field name="arch" type="xml">
+            <field name="name" position="after">
+<!--                <field name="move_id"/>-->
+<!--                <field name="check_number"/>-->
+            </field>
+        </field>
+    </record>
+</odoo>

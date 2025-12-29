@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <template id="worksheet_custom_page" inherit_id="industry_fsm.worksheet_custom_page">
+            <xpath expr="//div[@t-out='user']" position="replace">
+                <div class="align-top" t-esc="user" t-options='{
+                                                   "widget": "contact",
+                                                   "fields": ["name", "address", "phone"]
+                                               }'/>
+            </xpath>
+            <xpath expr="//div[1]/div[1]" position="after">
+                <br/>
+                <div class="row mt32 mb32" id="informations">
+                    <div t-if="doc.product_id" class="col-auto col-3 mw-100 mb-2">
+                        <strong>Article:</strong>
+                        <p class="m-0" t-field="doc.product_id"/>
+                    </div>
+                    <div t-if="doc.lot_id" class="col-auto col-3 mw-100 mb-2">
+                        <strong>Actif:</strong>
+                        <p class="m-0" t-field="doc.lot_id"/>
+                    </div>
+                    <div t-if="doc.date_installation" class="col-auto col-3 mw-100 mb-2">
+                        <strong>Date d'installation:</strong>
+                        <p class="m-0" t-field="doc.date_installation"/>
+                    </div>
+                    <div t-if="doc.date_last_maintenance" class="col-auto col-3 mw-100 mb-2">
+                        <strong>Date dernier service:</strong>
+                        <p class="m-0" t-field="doc.date_last_maintenance"/>
+                    </div>
+                </div>
+                <h2 t-if="doc.description">Description</h2>
+                <div t-if="doc.description"><span t-field="doc.description"/></div>
+            </xpath>
+            <xpath expr="//div[@name='worksheet_task_timesheet']//thead/tr/th[1]" position="after">
+                <th class="text-start">Début</th>
+                <th class="text-start">Fin</th>
+            </xpath>
+            <xpath expr="//div[@name='worksheet_task_timesheet']//tbody/t/tr/td[1]" position="after">
+                <td>
+                    <span t-field="line.punch_in" t-options="{'widget': 'float_time'}"/>
+                </td>
+                <td>
+                    <span t-field="line.punch_out" t-options="{'widget': 'float_time'}"/>
+                </td>
+            </xpath>
+        </template>
+
+        <template id="worksheet_custom_page" inherit_id="industry_fsm_sale.worksheet_time_and_material">
+            <xpath expr="//table[hasclass('o_main_table')]//th[3]" position="replace">
+            </xpath>
+            <xpath expr="//table[hasclass('o_main_table')]//th[@t-if='final_tax']" position="replace">
+            </xpath>
+            <xpath expr="//table[hasclass('o_main_table')]//th[@t-if='display_discount']" position="replace">
+            </xpath>
+            <xpath expr="//table[hasclass('o_main_table')]//th[3]" position="replace">
+            </xpath>
+            <xpath expr="//table[hasclass('o_main_table')]//td[3]" position="replace">
+            </xpath>
+            <xpath expr="//table[hasclass('o_main_table')]//td[@t-if='final_tax']" position="replace">
+            </xpath>
+            <xpath expr="//table[hasclass('o_main_table')]//td[@t-if='display_discount']" position="replace">
+            </xpath>
+            <xpath expr="//table[hasclass('o_main_table')]//td[hasclass('o_price_total')]" position="replace">
+            </xpath>
+            <xpath expr="//tr[hasclass('is-subtotal')]" position="replace">
+            </xpath>
+            <xpath expr="//div[@name='so_total_summary']" position="replace">
+            </xpath>
+        </template>
+    </data>
+</odoo>
+
+
+
+

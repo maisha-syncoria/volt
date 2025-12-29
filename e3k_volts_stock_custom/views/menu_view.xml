@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="search_product_lot_filter_inherit_product_actif" model="ir.ui.view">
+        <field name="name">stock.production.lot.search.inherit</field>
+        <field name="model">stock.lot</field>
+        <field name="inherit_id" ref="stock.search_product_lot_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='product_id']" position="after">
+                <filter domain="[('is_actif', '=', True)]" name="actif" string="Actifs"/>
+            </xpath></field>
+    </record>
+    <record id="action_production_lot_form_actif" model="ir.actions.act_window">
+        <field name="name">Actifs</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">stock.lot</field>
+        <field eval="[(5, 0, 0),                           (0, 0, {'view_mode': 'list', 'view_id': ref('stock.view_production_lot_tree')}),                           (0, 0, {'view_mode': 'form', 'view_id': ref('stock.view_production_lot_form')})]" name="view_ids"/>
+        <field name="search_view_id" ref="stock.search_product_lot_filter"/>
+        <field name="context">{'search_default_group_by_product': 1, 'search_default_actif': 1, 'display_complete': True, 'default_company_id': allowed_company_ids[0]}</field>
+    </record>
+    <menuitem action="e3k_volts_stock_custom.action_production_lot_form_actif" id="stock_production_lot_menu" name="Actifs" parent="stock.menu_stock_root" sequence="80"/>
+    <menuitem action="e3k_volts_stock_custom.action_production_lot_form_actif" id="sale_production_lot_menu" name="Actifs" parent="sale.sale_menu_root" sequence="25"/>
+    <menuitem action="e3k_volts_stock_custom.action_production_lot_form_actif" id="calendar_production_lot_menu" name="Actifs" parent="calendar.mail_menu_calendar" sequence="30"/>
+</odoo>

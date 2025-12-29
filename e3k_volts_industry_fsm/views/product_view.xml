@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+<record id="view_product_product_kanban_material_default_code" model="ir.ui.view">
+        <field name="name">project.task.product.kanban.default_code</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="industry_fsm_sale.view_product_product_kanban_material"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position='after'>
+                <field name="display_name"/>
+            </xpath>
+            <xpath expr="//strong[@class='o_kanban_record_title']" position='replace'>
+                <strong class="o_kanban_record_title">
+                    <div>
+                        <strong>
+                            <span t-esc="record.display_name.value"/>
+                        </strong>
+                    </div>
+                </strong>
+            </xpath>
+        </field>
+    </record>
+</odoo>

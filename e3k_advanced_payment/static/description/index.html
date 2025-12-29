@@ -1,0 +1,256 @@
+
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html charset=UTF-8"/>
+</head>
+<body>
+<table width="100%">
+    <tr><td>
+        <table width="100%" style="background-color: #e6252f; background-image: url(img/header-bg.jpg); background-repeat: no-repeat; background-size: cover; background-position: center;">
+            <tr height="35"></tr>
+                <tr>
+                    <td align="center">
+                        <img src="img/header.png" style="width: 600px; margin: 0 auto; display: block;" alt="E3K | Partenaire Technologique | Odoo">
+                    </td>
+                </tr>
+                <tr height="35"></tr>
+            </table>
+    </td></tr>
+    <tr style="background-image: url('img/pattern.jpg');">
+
+    </tr>
+    <tr style="background-image: url('img/pattern.jpg');"><td>
+        <table width="100%">
+
+            <td width="100%" align="center">
+                <table width="600" align="center" style="background-color: #F4F5F5;">
+                    <tr >
+                        <td style="border: 2px solid;">Titre</td>
+                        <td style="border: 2px solid;">Advance Payment</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 2px solid;"> Nom technique</td>
+                        <td style="border: 2px solid;">e3k_advance_payment</td>
+                    </tr>
+                    <tr >
+                        <td style="border: 2px solid;">Catégorie</td>
+                        <td style="border: 2px solid;">Comptabilité</td>
+                    </tr>
+                    </table>
+                <table width="600" style="margin: 0 auto; background-color: #F4F5F5; border-bottom: 15px solid #2D2F3C;">
+
+
+
+                    <tr><td>
+                        <table class="table table-bordered">
+
+
+
+
+
+                            <tr><th><p style="font-family: 'Lato', arial; color: #2D2F3C; font-weight: 900; font-size: 25px; line-height: 1; margin: 10px 0;">Résumé (1-2 phrases sur l’utilité / «features» du module) </p></th></tr>
+                            <tr><td>
+                                <p style="color: #707593;  font-size: 15px;
+                                                font-family: 'Roboto', arial;">Ce module permet de payer plusieurs factures en même temps et d'ajouter automatiquement des escomptes de paiement.
+                                    <br/>
+                                </p>
+
+
+
+                            </td></tr>
+                            <tr><th><p style="font-family: 'Lato', arial; color: #2D2F3C; font-weight: 900; font-size: 25px; line-height: 1; margin: 10px 0;">Module(s) requis </p></th></tr>
+                            <tr><td><p style="margin: 5px 0; color: #707593; font-weight: 500; font-size: 21px;
+                                                font-family: 'Roboto', arial; font-weight: 500;">Modules Comptabilité, Achat, Vente</p></td></tr>
+                            <tr><th>
+                                <p style="font-family: 'Lato', arial; color: #2D2F3C; font-weight: 900; font-size: 25px; line-height: 1; margin: 10px 0;">
+                                    Étapes de mise en place / configuration du module
+                                </p>
+                            </th></tr>
+                            <tr><td><ol>
+                                <li>
+                                    <p> Il est suggéré d'avoir des comptes "Escomptes sur ventes" et "Escompte sur achats" dans le Plan comptable, mais il est aussi possible d'enregistrer les escomptes dans un autre compte.</p>
+                                    <img style="margin: 16px 0; display: block; max-width: 100%; width: 100%;" src="img/img1.png"> <br/>
+                                </li>
+
+                                <li>
+                                    <p>Il faut associer des journaux aux escomptes pour la ou les sociétés. Il est possible de créer un "Journal des escomptes"
+                                        ou encore d'utiliser le "Journal des clients" et "Journal des fournisseurs" ou même le "Journal Opérations diverses". </p>
+                                    <img style="margin: 16px 0; display: block; max-width: 100%; width: 100%;" src="img/img2.png">
+                                </li>
+                                <li>
+                                    <p>3. Configurer les conditions de paiement (pour chaque escompte différent en termes de pourcentage et/ou de nombre de journée pour prendre l’escompte) : </p>
+                                        <p>a) Description de la condition de paiement <br/>
+                                            b) Pourcentage d’escompte <br/>
+
+                                            c) Nombre de jours pour bénéficier de l’escompte <br/>
+
+                                            d) Catégorie/s de produit à exclure de l’escompte (Ex. : Fret à l’achat) <br/>
+
+                                            e) Description sur la facture (si besoin) <br/>
+
+                                            f) Délais : <br/>
+                                            <ul>
+                                                <li>Ajouter une ligne :</li>
+                                                <ul>
+                                                    <li>Type = Pourcentage</li>
+                                                    <li>Valeur = 0,00</li>
+                                                    <li>Nombre de jours = Nombre de jours pour avoir l’escompte (ex. : 10 jours)</li>
+                                                </ul>
+                                                <li>Ajouter une ligne :</li>
+                                                <ul>
+                                                    <li>Type = Balance</li>
+                                                    <li>Valeur = 0,00</li>
+                                                    <li>Nombre de jours = Nombre de jours pour payer la facture au complet (ex. : 30 jours)</li>
+                                                </ul>
+                                            </ul>
+                                            g) Dans la partie Escomptes : inclure les comptes « Escomptes sur ventes » et « Escomptes sur achats »
+                                        </p>
+                                    <img style="margin: 16px 0; display: block; max-width: 100%; width: 100%;" src="img/img3.png"> <br/>
+                                </li>
+                            </ol></td></tr>
+
+                            <tr><th><p style="font-family: 'Lato', arial; color: #2D2F3C; font-weight: 900; font-size: 25px; line-height: 1; margin: 10px 0;">Fonctionnement du module </p></th></tr>
+                            <tr><td><ol>
+                                <li>
+                                    <p> Aller dans le module Comptabilité, dans le menu « Fournisseurs » pour une facture Fournisseur ou « Clients » pour une facture Client et sélectionner « Paiements ».  </p>
+
+                                </li>
+                                <li>
+                                    <p>Créer un nouveau paiement. </p>
+
+                                </li>
+
+                                <li>
+                                    <p>Sélectionner le fournisseur à payer. </p>
+
+                                </li>
+                                <li>
+                                    <p> Cliquer sur le bouton « Pick Invoices » qui apparaîtra en-haut à gauche. </p>
+                                    <img style="margin: 16px 0; display: block; max-width: 100%; width: 100%;" src="img/img4.png"> <br/>
+                                </li>
+
+                                <li>
+                                    <p>Cliquer sur « Ajouter une ligne » pour ouvrir une fenêtre avec les factures à payer. </p>
+                                    <img style="margin: 16px 0; display: block; max-width: 100%; width: 100%;" src="img/img5.png"> <br/>
+
+                                </li>
+
+                                <li>
+                                    <p> Sélectionner les factures qui doivent être payées et cliquer sur « Sélectionner »</p>
+                                    <img style="margin: 16px 0; display: block; max-width: 100%; width: 100%;" src="img/img6.png"> <br/>
+
+                                </li>
+                                <li>
+                                    <p>Cliquer sur « Pick Invoices » pour inclure les factures dans la pièce de paiement.</p>
+                                    <img style="margin: 16px 0; display: block; max-width: 100%; width: 100%;" src="img/img7.png"> <br/>
+
+                                </li>
+                                <li>
+                                    <p>Si des escomptes sont applicables, ils apparaîtront en bas à droite pour chaque facture. Le montant payé est toujours le montant en-dessous de « Paiement partiel ».</p>
+                                    <img style="margin: 16px 0; display: block; max-width: 100%; width: 100%;" src="img/img8.png"> <br/>
+
+                                </li>
+                                <li>
+                                    <p>Appuyer sur « Valider »</p>
+                                </li>
+                                <li>
+                                    <p>Continuer avec votre procédure de paiement habituelle : Chèque, Transfert bancaire, etc.</p>
+                                </li>
+                            </ol></td><tr/>
+                            <tr><th>
+                                <p style="font-family: 'Lato', arial; color: #2D2F3C; font-weight: 900; font-size: 25px; line-height: 1; margin: 10px 0;">
+                                   Astuces possibles / autres informations importantes
+                                </p>
+                            </th></tr>
+                            <tr><td><ol>
+                                <li>
+                                    <p>Il est possible de modifier manuellement les escomptes dans la pièce de paiement avant d’effectuer le paiement.</p>
+                                    <img style="margin: 16px 0; display: block; max-width: 100%; width: 100%;" src="img/img9.png"> <br/>
+                                </li>
+                                <li>
+                                    <p>Lorsque le module "Custom cheque" est aussi utilisé, les escomptes apparaîtront sur le rapport des paiements inclus avec le chèque imprimé.</p>
+                                    <img style="margin: 16px 0; display: block; max-width: 100%; width: 100%;" src="img/img10.png"> <br/>
+                                </li>
+                            </ol>
+                            </td>
+                            </tr>
+                            
+                        </table>
+                    </td>
+                        <td width="20"></td>
+                    </tr><tr width="20"></tr>
+                    </table>
+                </td></tr><tr height="40"></tr>
+            </table>
+        </td>
+    </tr>
+    <tr bgcolor="#F4F5F5">
+        <td bgcolor="#F4F5F5" align="center">
+            <table style="max-width: 600px; margin: 0 auto; width: 100%; font-family: Arial; text-align: center;">
+                <tr height="40"></tr>
+                <tr><td><p style="font-family: 'Lato', arial; color: #2D2F3C; font-weight: 900; font-size: 36px; line-height: 1; margin: 0;">Nos services</p></td></tr>
+                <tr height="40"></tr>
+                <tr>
+                    <td>
+                        <table width="100%" style="text-align: center;">
+                            <tr>
+                                <td width="33%" align="center">
+                                    <img src="img/service-01.png" height="60px">
+                                    <span style="color: #707593; font-weight: 400; display: block; margin-top: 15px; font-family: 'Lato', arial; font-weight: bold">Personnalisation</span>
+                                </td>
+                                <td width="33%" align="center">
+                                    <img src="img/service-02.png" height="60px">
+                                    <span style="color: #707593; font-weight: 400; display: block; margin-top: 15px; font-family: 'Lato', arial; font-weight: bold">Intégration</span>
+                                </td>
+                                <td width="33%" align="center">
+                                    <img src="img/service-03.png" height="60px">
+                                    <span style="color: #707593; font-weight: 400; display: block; margin-top: 15px; font-family: 'Lato', arial; font-weight: bold">Installation</span>
+                                </td>
+                            </tr>
+                            <tr height="40"></tr>
+                            <tr>
+                                <td width="33%" align="center">
+                                    <img src="img/service-04.png" height="60px">
+                                    <span style="color: #707593; font-weight: 400; display: block; margin-top: 15px; font-family: 'Lato', arial; font-weight: bold">Création et mise à jour</span>
+                                </td>
+                                <td width="33%" align="center">
+                                    <img src="img/service-05.png" height="60px">
+                                    <span style="color: #707593; font-weight: 400; display: block; margin-top: 15px; font-family: 'Lato', arial; font-weight: bold">Migration</span>
+                                </td>
+                                <td width="33%" align="center">
+                                    <img src="img/service-06.png" height="60px">
+                                    <span style="color: #707593; font-weight: 400; display: block; margin-top: 15px; font-family: 'Lato', arial; font-weight: bold">Soutien technique</span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr height="40"></tr>
+            </table>
+
+        </td>
+    </tr>
+
+    <tr bgcolor="#2D2F3C">
+        <td bgcolor="#2D2F3C" align="center">
+            <table width="100%">
+                <tr height="60"></tr>
+                <tr>
+                    <td align="center">
+                        <img src="img/logo.png" width="340" style="display: block; margin: 0 auto;" alt="E3K | Partenaire Technologique | Odoo">
+                    </td>
+                </tr>
+                <tr height="40"><td>&nbsp;</td></tr>
+                <tr>
+                    <td style="text-align: center; color: #fff;">
+                        <p style="margin: 0; padding: 0; font-size: 21px; font-family: 'Lato', arial; font-weight: bold;">Contactez-nous</p>
+                        <p style="margin: 10px 0 0; padding: 0; font-family: 'Roboto', arial; font-weight: 400;"><a style="color: #fff; text-decoration: none;" href="mailto:support-erp@e3k.co">support-erp@e3k.co</a> | <a style="color: #fff; text-decoration: none;" href="https://www.e3k.co">www.e3k.co</a></p>
+                    </td>
+                </tr>
+                <tr height="60"><td>&nbsp;</td></tr>
+            </table>
+        </td>
+    </tr>
+</table>
+</body>
+</html>

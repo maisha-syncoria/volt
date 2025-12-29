@@ -1,0 +1,48 @@
+.ckus_top_page {
+  .ckus_check {
+    top: 3.45in;
+  }
+  .ckus_stub_1 {
+    top: 0in;
+    & > table {
+      font-size: 10px;
+    }
+  }
+  .ckus_stub_2 {
+    top: 7in;
+    top: 8.7in;
+    & > table {
+      font-size: 10px;
+    }
+  }
+  .ckus_amount_in_word {
+    top: 2.45in;
+    width: 7.5in;
+  }
+}
+div {
+  &.check_area {
+    font-size: 16px;
+  }
+  &.ckus_stub {
+    &.ckus_stub_1 {
+      & > div {
+        &.stub_total_amount {
+          position: relative;
+        }
+        &.row {
+          &.summary_line {
+            margin-bottom: 0in;
+          }
+        }
+      }
+    }
+    &.ckus_stub_2 {
+      & > div {
+        &.stub_total_amount {
+          position: relative;
+        }
+      }
+    }
+  }
+}

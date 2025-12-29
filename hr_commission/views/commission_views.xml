@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_hr_commission_form" model="ir.ui.view">
+        <field name="name">hr.commission.form</field>
+        <field name="model">hr.commission</field>
+        <field name="arch" type="xml">
+            <form class="oe_form_nomargin" string="Commission">
+                <header>
+                    <button class="btn-primary" invisible="state != 'draft'" name="action_confirm" string="Confirm" type="object"/>
+                    <button class="btn-default" invisible="state != 'cancel'" name="action_draft" string="Set Draft" type="object"/>
+                    <button class="btn-default" invisible="state != 'done'" name="action_mark_paid" string="Mark Paid" type="object"/>
+                    <button class="btn-default" context="{'force_delete': True}" invisible="state == 'cancel'" name="action_cancel" string="Cancel" type="object"/>
+                    <field modifiers="{'readonly': true}" name="state" on_change="1" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                    </div>
+                    <div class="oe_title">
+                    </div>
+                    <group>
+                        <group>
+                            <field modifiers="{'readonly': [('state', '!=', 'draft')]}" name="employee_id"/>
+                            <field domain="[('employee_id', '=', employee_id)]" modifiers="{'readonly': [('state', '!=', 'draft')]}" name="contract_id"/>
+                            <field modifiers="{'readonly': [('state', '!=', 'draft')]}" name="structure_id"/>
+                            <field modifiers="{'readonly': [('state', '!=', 'draft')]}" name="source_move_id"/>
+                            <field groups="base.group_multi_company" modifiers="{'readonly': [('state', '!=', 'draft')]}" name="company_id"/>
+                            <field modifiers="{'readonly': [('state', 'not in', ('draft', 'done'))]}" name="memo"/>
+                        </group>
+                        <group>
+                            <field modifiers="{'readonly': [('state', '!=', 'draft')]}" name="rate_type"/>
+                            <field name="rate" readonly="contract_id != False and rate_type != 'manual'"/>
+                            <field modifiers="{'readonly': [('state', '!=', 'draft')]}" name="base_total"/>
+                            <field modifiers="{'readonly': [('state', '!=', 'draft')]}" name="base_amount"/>
+                            <field force_save="1" name="amount" readonly="1"/>
+                            <field invisible="move_date == False" name="move_date" readonly="1"/>
+                            <field invisible="rate_type != 'manual' or move_date != False" name="accounting_date" readonly="state != 'draft'"/>
+                            <field invisible="move_id == False" name="move_id" readonly="state != 'draft'"/>
+                            <field invisible="payment_id == False" name="payment_id" readonly="1"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form></field>
+    </record>
+    <record id="view_hr_commission_tree" model="ir.ui.view">
+        <field name="name">hr.commission.list</field>
+        <field name="model">hr.commission</field>
+        <field name="arch" type="xml">
+            <list decoration-info="state == 'draft'" decoration-muted="state == 'cancel'">
+                <field name="create_date"/>
+                <field name="source_move_id"/>
+                <field name="employee_id"/>
+                <field name="contract_id"/>
+                <field name="base_total" string="Invoice Total" sum="Invoice Total"/>
+                <field name="base_amount" string="Base" sum="Base Total"/>
+                <field name="amount" string="Commission" sum="Commission Total"/>
+                <field name="state"/>
+                <field name="move_date"/>
+                <field groups="base.group_multi_company" name="company_id"/>
+            </list></field>
+    </record>
+    <record id="view_hr_commission_pivot" model="ir.ui.view">
+        <field name="name">hr.commission.pivot</field>
+        <field name="model">hr.commission</field>
+        <field name="arch" type="xml">
+            <pivot string="Commissions">
+                <field interval="week" name="create_date" type="row"/>
+                <field name="state" type="row"/>
+                <field name="employee_id" type="col"/>
+                <field name="amount" type="measure"/>
+            </pivot></field>
+    </record>
+    <record id="view_hr_commission_pivot_graph" model="ir.ui.view">
+        <field name="name">hr.commission.graph</field>
+        <field name="model">hr.commission</field>
+        <field name="arch" type="xml">
+            <graph stacked="True" string="Commissions">
+                <field interval="week" name="create_date" type="row"/>
+                <field name="state" type="row"/>
+                <field name="amount" type="measure"/>
+            </graph></field>
+    </record>
+    <record id="view_hr_commission_search" model="ir.ui.view">
+        <field name="name">hr.commission.search</field>
+        <field name="model">hr.commission</field>
+        <field name="arch" type="xml">
+            <search string="Search Commission">
+                <field name="source_move_id"/>
+                <field name="employee_id"/>
+                <field name="contract_id"/>
+                <separator/>
+                <filter domain="[('state', '=', 'draft')]" name="new" string="New"/>
+                <filter domain="[('state', '=', 'done')]" name="confirmed" string="Confirmed"/>
+                <filter domain="[('state', '=', 'paid')]" name="paid" string="Paid"/>
+                <filter domain="[('state', '=', 'cancel')]" name="cancelled" string="Cancelled"/>
+                <group expand="0" name="group_by" string="Group By">
+                    <filter context="{'group_by': 'state'}" domain="[]" name="group_state" string="Status"/>
+                    <filter context="{'group_by': 'employee_id'}" domain="[]" name="group_employee" string="Employee"/>
+                    <filter context="{'group_by': 'source_move_id'}" domain="[]" name="group_invoice" string="Invoice"/>
+                </group>
+            </search></field>
+    </record>
+    <record id="action_hr_commission" model="ir.actions.act_window">
+        <field name="name">Commissions</field>
+        <field name="res_model">hr.commission</field>
+        <field name="view_mode">list,form,pivot,graph</field>
+    </record>
+    <menuitem action="action_hr_commission" id="menu_action_account_commission_root" parent="account.menu_finance_receivables" sequence="120"/>
+    <menuitem action="action_hr_commission" id="menu_action_account_commission_form" parent="menu_action_account_commission_root" sequence="10"/>
+    <record id="action_commission_mark_paid" model="ir.actions.server">
+        <field name="name">Mark Paid</field>
+        <field name="type">ir.actions.server</field>
+        <field name="state">code</field>
+        <field name="model_id" ref="hr_commission.model_hr_commission"/>
+        <field name="binding_model_id" ref="hr_commission.model_hr_commission"/>
+        <field name="code">action = records.action_mark_paid()</field>
+    </record>
+    <!-- Commission Payments -->
+    <record id="view_hr_commission_payment_form" model="ir.ui.view">
+        <field name="name">hr.commission.payment.form</field>
+        <field name="model">hr.commission.payment</field>
+        <field name="arch" type="xml">
+            <form string="Commission Payment">
+                <header/>
+                <sheet>
+                    <div class="oe_button_box" name="button_box"/>
+                    <h1>
+                        <field name="name" placeholder="Commission Payment Description"/>
+                    </h1>
+                    <group>
+                        <group>
+                            <field name="date"/>
+                            <field name="employee_id" readonly="1"/>
+                            <field name="commission_count"/>
+                            <field name="commission_amount"/>
+                        </group>
+                        <group>
+                            <field name="commission_ids" nolabel="1" readonly="1">
+                                <list>
+                                    <field name="source_move_id"/>
+                                    <field name="amount"/>
+                                    <field name="move_date"/>
+                                </list></field>
+                        </group>
+                    </group>
+                </sheet>
+            </form></field>
+    </record>
+    <record id="view_hr_commission_payment_tree" model="ir.ui.view">
+        <field name="name">hr.commission.payment.list</field>
+        <field name="model">hr.commission.payment</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="date"/>
+                <field name="employee_id"/>
+                <field name="name"/>
+                <field name="commission_count" sum="Commission Count Total"/>
+                <field name="commission_amount" sum="Commission Amount Total"/>
+            </list></field>
+    </record>
+    <record id="view_hr_commission_payment_search" model="ir.ui.view">
+        <field name="name">hr.commission.payment.search</field>
+        <field name="model">hr.commission.payment</field>
+        <field name="arch" type="xml">
+            <search string="Search Commission Payment">
+                <field name="employee_id"/>
+                <group expand="0" name="group_by" string="Group By">
+                    <filter context="{'group_by': 'employee_id'}" domain="[]" name="group_employee" string="Employee"/>
+                    <filter context="{'group_by': 'date'}" domain="[]" name="group_date" string="Date"/>
+                </group>
+            </search></field>
+    </record>
+    <record id="action_hr_commission_payment" model="ir.actions.act_window">
+        <field name="name">Commission Payments</field>
+        <field name="res_model">hr.commission.payment</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <menuitem action="action_hr_commission_payment" id="menu_action_account_commission_payment_form" parent="menu_action_account_commission_root" sequence="10"/>
+    <!-- Commission Structure -->
+    <record id="view_hr_commission_structure_form" model="ir.ui.view">
+        <field name="name">hr.commission.structure.form</field>
+        <field name="model">hr.commission.structure</field>
+        <field name="arch" type="xml">
+            <form class="oe_form_nomargin" string="Commission Structure">
+                <header/>
+                <sheet>
+                    <div class="oe_button_box" name="button_box"/>
+                    <div class="oe_title">
+                        <field name="name"/>
+                    </div>
+                    <group>
+                        <field name="line_ids" nolabel="1">
+                            <list editable="bottom">
+                                <field invisible="1" name="structure_id"/>
+                                <field name="employee_id"/>
+                                <field name="rate"/>
+                            </list></field>
+                    </group>
+                </sheet>
+            </form></field>
+    </record>
+    <record id="action_commission_structure" model="ir.actions.act_window">
+        <field name="name">Commission Structures</field>
+        <field name="res_model">hr.commission.structure</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <menuitem action="action_commission_structure" id="menu_action_account_commission_structure" parent="menu_action_account_commission_root" sequence="30"/>
+</odoo>

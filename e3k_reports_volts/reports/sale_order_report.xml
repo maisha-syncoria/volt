@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_sale_order_volts_default_reports" inherit_id="e3k_default_reports.report_sale_e3k">
+        <xpath expr="//td[@name='account_sale_line_code']/span" position="replace">
+            <span t-field="line.product_id.customer_code" t-options="{'widget': 'text'}"/>
+        </xpath>
+    </template>
+</odoo>

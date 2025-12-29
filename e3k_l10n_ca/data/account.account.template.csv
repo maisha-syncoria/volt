@@ -1,0 +1,96 @@
+"id","name","code","user_type_id/id","reconcile","chart_template_id/id","e3k_ca_chart"
+e3k_ca_chart_1120en,Account no.2,1120,account.data_account_type_liquidity,1,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1121en,Account no.2 - Outstanding receipts,1121,account.data_account_type_current_assets,1,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1122en,Account no.2 - Outstanding payments,1122,account.data_account_type_current_assets,1,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1199en,Import transit account Bank,1199,account.data_account_type_current_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1250en,Bad debt provisions,1250,account.data_account_type_current_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1299en,Import transit account CAP-CAR,1299,account.data_account_type_current_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1310en,Shareholder advance,1310,account.data_account_type_current_assets,1,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1500en,Stock,1500,account.data_account_type_current_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1510en,Stock transit,1510,account.data_account_type_current_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1520en,Stock transit - Production,1520,account.data_account_type_current_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1600en,Leasehold improvements,1600,account.data_account_type_non_current_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1601en,Accumulated depreciation - Leasehold improvements,1601,account.data_account_type_non_current_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1610en,Furniture & equipment,1610,account.data_account_type_fixed_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1611en,Accumulated depreciation - Furniture & equipment,1611,account.data_account_type_fixed_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1620en,Equipment & Tools,1620,account.data_account_type_fixed_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1621en,Accumulated depreciation - Equipment & Tools,1621,account.data_account_type_fixed_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1630en,Computer hardware,1630,account.data_account_type_fixed_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1631en,Accumulated depreciation - Computer hardware,1631,account.data_account_type_fixed_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1680en,Vehicules,1680,account.data_account_type_fixed_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1681en,Accumulated depreciation - Vehicules,1681,account.data_account_type_fixed_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1700en,Building,1700,account.data_account_type_fixed_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1701en,Accumulated depreciation - Building,1701,account.data_account_type_fixed_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1720en,Achalandage,1720,account.data_account_type_non_current_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1730en,Business start-up costs,1730,account.data_account_type_non_current_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_1800en,Land,1800,account.data_account_type_fixed_assets,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2010en,Credit card,2010,account.data_account_type_current_liabilities,1,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2011en,Credit card - Outstanding receipts,2011,account.data_account_type_current_liabilities,1,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2012en,Credit card - Outstanding payments,2012,account.data_account_type_current_liabilities,1,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2020en,Line of credit,2020,account.data_account_type_current_liabilities,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2110en,Accrued liabilities,2110,account.data_account_type_current_liabilities,1,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2200en,Prepaid sales / Deposits,2200,account.data_account_type_current_liabilities,1,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2300en,Salaries payable,2300,account.data_account_type_current_liabilities,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2310en,Vacation payable,2310,account.data_account_type_current_liabilities,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2320en,DAS federal payable,2320,account.data_account_type_current_liabilities,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2330en,DAS provincial payable,2330,account.data_account_type_current_liabilities,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2340en,CNESST payable,2340,account.data_account_type_current_liabilities,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2350en,Group insurance payable,2350,account.data_account_type_current_liabilities,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2490en,Taxes payables/receivables,2490,account.data_account_type_current_liabilities,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2500en,Federal tax payable and instalments,2500,account.data_account_type_current_liabilities,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2510en,Provincial tax payable and instalments,2510,account.data_account_type_current_liabilities,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2600en,Bank loans,2600,account.data_account_type_current_liabilities,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2610en,Mortgage payable,2610,account.data_account_type_current_liabilities,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2700en,Due to shareholder A,2700,account.data_account_type_current_liabilities,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_2710en,Due to shareholder B,2710,account.data_account_type_current_liabilities,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_3100en,Ordinary shares,3100,account.data_account_type_equity,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_3200en,Preferred shares,3200,account.data_account_type_equity,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_3500en,Retained earnings,3500,account.data_account_type_equity,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_3600en,Net profit,3600,account.data_unaffected_earnings,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_3900en,Dividends,3900,account.data_account_type_equity,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_4200en,Discount on sales,4200,account.data_account_type_revenue,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_4300en,Transportation revenue,4300,account.data_account_type_revenue,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_4700en,Interest income,4700,account.data_account_type_revenue,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_4800en,Grant income,4800,account.data_account_type_revenue,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_4900en,Other income,4900,account.data_account_type_other_income,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_5300en,Other purchases,5300,account.data_account_type_direct_costs,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_5310en,Freight,5310,account.data_account_type_direct_costs,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_5320en,Custom fees,5320,account.data_account_type_direct_costs,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_5500en,Shipping,5500,account.data_account_type_direct_costs,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_5700en,Subcontrat,5700,account.data_account_type_direct_costs,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_5800en,Discount on purchases,5800,account.data_account_type_direct_costs,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_5900en,Variation on inventory,5900,account.data_account_type_direct_costs,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_6100en,Commissions,6100,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_6200en,Advertising and promotion,6200,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_6300en,Entertainment expenses,6300,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_6400en,Marketing,6400,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7100en,Salaries,7100,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7110en,Bonus,7110,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7120en,Benefits,7120,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7190en,Payroll management cost,7190,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7300en,Rent,7300,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7310en,Repair & maintenance,7310,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7330en,Insurance,7330,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7350en,Small tools,7350,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7360en,Warehouse rental,7360,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7400en,Office expenses,7400,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7410en,Mail & postage,7410,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7420en,Phone & Internet,7420,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7500en,Computer supplies,7500,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7600en,Travelling expenses,7600,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7610en,Fuel,7610,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7630en,Rolling stock rental,7630,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7640en,Maintenance & Repairs rolling vehicle,7640,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7650en,Vehicule registration,7650,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_7800en,Accounting & legal fees,7800,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_8100en,Gain/Loss on foreigh exchange,8100,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_8500en,Taxes and permits,8500,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_8600en,Bad debt,8600,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_8850en,Donations,8850,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_9100en,Bank fees and interest,9100,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_9110en,Line of credit fees,9110,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_9120en,Long-term loans interest,9120,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_9130en,Penalty and interest,9130,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_9200en,Credit card fees,9200,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_9500en,Amortization,9500,account.data_account_type_depreciation,0,l10n_ca.ca_en_chart_template_en,1
+e3k_ca_chart_9600en,Income tax,9600,account.data_account_type_expenses,0,l10n_ca.ca_en_chart_template_en,1

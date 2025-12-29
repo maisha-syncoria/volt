@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_production_lot_tree_inherited_volts" model="ir.ui.view">
+        <field name="name">stock.lot.list.inherit.volts</field>
+        <field name="model">stock.lot</field>
+        <field name="inherit_id" ref="stock.view_production_lot_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='ref']" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <xpath expr="//field[@name='ref']" position="after">
+                <field name="partner_id"/>
+                <field name="address"/>
+                <field name="date_next_maintenance" optional="hide"/>
+                <field name="date_last_maintenance" optional="hide"/>
+            </xpath></field>
+    </record>
+    <record id="view_production_lot_form_inherited_volts" model="ir.ui.view">
+        <field name="name">stock.production.lot.form.inherit.volts</field>
+        <field name="model">stock.lot</field>
+        <field name="inherit_id" ref="stock.view_production_lot_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="attributes">
+            </xpath>
+            <xpath expr="//field[@name='ref']" position="after">
+                <label for="delay_next_maintenance" invisible="is_actif != True"/>
+                <div class="o_row" invisible="is_actif != True">
+                    <field name="delay_next_maintenance"/>
+                    <span>
+                        Jour (s)
+                    </span>
+                </div>
+            </xpath>
+            <xpath expr="//page[1]" position="before">
+                <field invisible="1" name="is_actif"/>
+                <page invisible="is_actif != True" string="Fiche d'installation">
+                    <group>
+                        <field name="partner_id" options="{'no_create': True}"/>
+                        <field name="address"/>
+                        <field name="date_installation"/>
+                        <field name="date_next_maintenance"/>
+                        <field name="date_last_maintenance"/>
+                    </group>
+                </page>
+                <page invisible="is_actif != True" string="Fiche technique">
+                    <group>
+                        <group>
+                            <field name="manufacturer"/>
+                            <field name="installed_by" options="{'no_create': True}"/>
+                            <field name="location_generator" options="{'no_create': True}"/>
+                            <field name="model_number_engine"/>
+                            <field name="serial_number_engine"/>
+                            <field name="ats_number_engine"/>
+                            <field name="ats_number_serial"/>
+                            <field name="fuel_type"/>
+                            <field name="kind_voltage"/>
+                            <field name="application"/>
+                            <field name="battery"/>
+                            <field name="date_replace_battery"/>
+                            <field name="candle_id" options="{'no_create': True}"/>
+                            <field name="air_filter_id" options="{'no_create': True}"/>
+                            <field name="air_filter_pre_cleaner_id" options="{'no_create': True}"/>
+                        </group>
+                        <group>
+                            <field name="oil_filter_id" options="{'no_create': True}"/>
+                            <field name="fuel_filter_id" options="{'no_create': True}"/>
+                            <field name="fuel_filter_secondary_id" options="{'no_create': True}"/>
+                            <field name="water_filter_id" options="{'no_create': True}"/>
+                            <field name="separator_filter_id" options="{'no_create': True}"/>
+                            <field name="glycol_filter_id" options="{'no_create': True}"/>
+                            <field name="glycol_qty_id" options="{'no_create': True}"/>
+                            <field name="oil_qty_id" options="{'no_create': True}"/>
+                            <field name="radiator_cap_id" options="{'no_create': True}"/>
+                            <field name="engine_heater_id" options="{'no_create': True}"/>
+                            <field name="belt_id" options="{'no_create': True}"/>
+                            <field name="starter_id" options="{'no_create': True}"/>
+                            <field name="alternator_model_id" options="{'no_create': True}"/>
+                            <field name="pump_id" options="{'no_create': True}"/>
+                            <field name="radiator_id" options="{'no_create': True}"/>
+                            <field name="alternator_serial_id" options="{'no_create': True}"/>
+                            <field name="thermostat_gasket_id" options="{'no_create': True}"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button class="oe_stat_button" icon="fa-wrench" name="action_view_tasks" type="object">
+                    <field name="count_tasks" string="Interventions" widget="statinfo"/>
+                </button>
+            </xpath></field>
+    </record>
+</odoo>

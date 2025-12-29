@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_task_form2_inherit_volts" model="ir.ui.view">
+        <field name="name">project.task.form2.inherit.volts</field>
+        <field name="model">project.task</field>
+        <field name="inherit_id" ref="industry_fsm.view_task_form2_inherit"/>
+        <field name="arch" type="xml">
+            <xpath expr="//button[@name='action_fsm_validate'][1]" position="attributes">
+                <attribute name="confirm">Êtes vous sûr de vouloir marquer comme fait ?</attribute>
+            </xpath>
+            <xpath expr="//button[@name='action_fsm_validate'][2]" position="attributes">
+                <attribute name="confirm">Êtes vous sûr de vouloir marquer comme fait ?</attribute>
+            </xpath>
+            <xpath expr="//field[@name='sale_line_id']" position="after">
+                <field name="payment_tag"/>
+                
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_task_form2_inherited_volts" model="ir.ui.view">
+        <field name="name">project.task.form.inherited.volts</field>
+        <field name="model">project.task</field>
+        <field name="inherit_id" ref="hr_timesheet.view_task_form2_inherited"/>
+        <field name="arch" type="xml">
+<!--            <xpath expr="//field[@name='partner_phone']" position="after">-->
+<!--                <field name="payment_tag"/>-->
+<!--            </xpath>-->
+<!--            <xpath expr="//field[@name='name']" position="attributes">-->
+<!--                <attribute name="attrs">{'readonly': [('is_fsm','=',True)]}</attribute>-->
+<!--            </xpath>-->
+            <xpath expr="//field[@name='user_ids']" position="after">
+                <field name="lot_id" domain="[('partner_id','=',partner_id)]"/>
+                <field name="product_id"/>
+            </xpath>
+            <xpath expr="//field[@name='tag_ids']" position="before">
+                <field name="date_maintenance"/>
+            </xpath>
+            <xpath expr="//page[1]" position="before">
+                <page string="Fiche technique">
+                    <group>
+                        <field name="date_installation"/>
+                        <field name="date_next_maintenance"/>
+                        <field name="date_last_maintenance"/>
+                    </group>
+                </page>
+            </xpath>
+            <xpath expr="//field[@name='timesheet_ids']/list/field[@name='date']" position="after">
+                <field name="punch_in" widget="timesheet_uom_no_toggle" optional="show" readonly="is_punc_in_out_readonly"/>
+                <field name="punch_out" widget="timesheet_uom_no_toggle" optional="show" readonly="is_punc_in_out_readonly"/>
+            </xpath>
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button name="action_view_events" icon="fa-calendar" class="oe_stat_button" type="object">
+                    <field string="Planifications" name="count_events" widget="statinfo"/>
+                </button>
+            </xpath>
+        </field>
+    </record>
+
+<!--    <record id="view_task_form2_inherited_volts_readonly" model="ir.ui.view">-->
+<!--        <field name="name">project.task.form.inherited.volts.readonly</field>-->
+<!--        <field name="model">project.task</field>-->
+<!--        <field name="inherit_id" ref="view_task_form2_inherited_volts"/>-->
+<!--&lt;!&ndash;        <field name="groups_id" eval="[(4, ref('e3k_volts_industry_fsm.group_edit_punch_in_out_timesheet'))]"/>&ndash;&gt;-->
+<!--        <field name="arch" type="xml">-->
+<!--            <xpath expr="//field[@name='timesheet_ids']/list/field[@name='punch_in']" position="attributes">-->
+<!--                <attribute name="readonly">0</attribute>-->
+<!--                <attribute name="groups">e3k_volts_industry_fsm.group_edit_punch_in_out_timesheet</attribute>-->
+
+<!--            </xpath>-->
+<!--            <xpath expr="//field[@name='timesheet_ids']/list/field[@name='punch_out']" position="attributes">-->
+<!--                <attribute name="readonly">0</attribute>-->
+<!--                <attribute name="groups">e3k_volts_industry_fsm.group_edit_punch_in_out_timesheet</attribute>-->
+
+<!--            </xpath>-->
+<!--        </field>-->
+<!--    </record>-->
+
+</odoo>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="project_task_view_search_fsm_volts" model="ir.ui.view">
+        <field name="name">project.task.search.fsm.volts</field>
+        <field name="model">project.task</field>
+        <field name="inherit_id" ref="industry_fsm.project_task_view_search_fsm"/>
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='schedule']" position="replace">
+                <filter string="À planifier" name="schedule"
+                        domain="['|',('user_ids', '=', False), ('count_events', '=', 0)]"
+                        groups="industry_fsm.group_fsm_manager"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="industry_fsm.project_task_action_fsm2" model="ir.actions.act_window">
+        <field name="context">{
+            'fsm_mode': True,
+            'show_address': True,
+            'search_default_my_tasks': True,
+            'search_default_schedule': True,
+            'fsm_task_kanban_whole_date': False,
+            'search_default_groupby_planned_date_begin': True,
+            'default_mode': 'day',
+            'default_scale': 'day',
+        }</field>
+    </record>
+
+    <menuitem
+        id="task_fsm_planning_menu"
+        name="Tâches de services"
+        action="industry_fsm.project_task_action_fsm"
+        parent="calendar.mail_menu_calendar"
+        sequence="30"/>
+</odoo>

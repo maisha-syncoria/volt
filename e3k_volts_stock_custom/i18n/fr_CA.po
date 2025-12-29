@@ -1,0 +1,322 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* e3k_volts_stock_custom
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 15.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-10-25 12:35+0000\n"
+"PO-Revision-Date: 2024-10-25 12:35+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: e3k_volts_stock_custom
+#: model_terms:ir.ui.view,arch_db:e3k_volts_stock_custom.view_production_lot_form_inherited_volts
+msgid "<span>Jour (s)</span>"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__ats_number_engine
+msgid "ATS numéro de Modèle"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__ats_number_serial
+msgid "ATS numéro de série"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.actions.act_window,name:e3k_volts_stock_custom.action_production_lot_form_actif
+#: model:ir.ui.menu,name:e3k_volts_stock_custom.calendar_production_lot_menu
+#: model:ir.ui.menu,name:e3k_volts_stock_custom.sale_production_lot_menu
+#: model:ir.ui.menu,name:e3k_volts_stock_custom.stock_production_lot_menu
+#: model_terms:ir.ui.view,arch_db:e3k_volts_stock_custom.search_product_lot_filter_inherit_product_actif
+#: model_terms:ir.ui.view,arch_db:e3k_volts_stock_custom.view_partner_form_inherited_volts
+msgid "Actifs"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_res_partner__address
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_res_users__address
+msgid "Address"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__address
+msgid "Adresse"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__application
+msgid "Application"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields.selection,name:e3k_volts_stock_custom.selection__stock_production_lot__installed_by__other
+msgid "Autres"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__battery
+msgid "Batterie"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__radiator_cap_id
+msgid "Bouchon Radiateur"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__candle_id
+msgid "Bougies"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__engine_heater_id
+msgid "Chauffe Moteur"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model_terms:ir.ui.view,arch_db:e3k_volts_stock_custom.product_template_search_view_volts
+msgid "Code client"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model,name:e3k_volts_stock_custom.model_res_partner
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__partner_id
+msgid "Contact"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_res_partner__count_lots
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_res_users__count_lots
+msgid "Count Lots"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__count_tasks
+msgid "Count Tasks"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__belt_id
+msgid "Courroie"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_product_product__customer_code
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_product_template__customer_code
+msgid "Customer code"
+msgstr "Code client"
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__date_installation
+msgid "Date d'installation"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__date_replace_battery
+msgid "Date de remplacement batterie"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__date_last_maintenance
+msgid "Date dernier service"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__date_next_maintenance
+msgid "Date next maintenance"
+msgstr "Date de prochaine maintenance"
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__delay_next_maintenance
+msgid "Délai pour créer maintenance"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__starter_id
+msgid "Démarreur"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__location_generator
+msgid "Emplacement génératrice"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_product_product__is_actif
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_product_template__is_actif
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__is_actif
+msgid "Est un actif ?"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__manufacturer
+msgid "Fabricant"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model_terms:ir.ui.view,arch_db:e3k_volts_stock_custom.view_production_lot_form_inherited_volts
+msgid "Fiche d'installation"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model_terms:ir.ui.view,arch_db:e3k_volts_stock_custom.view_production_lot_form_inherited_volts
+msgid "Fiche technique"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__separator_filter_id
+msgid "Filtre séparateur"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__air_filter_id
+msgid "Filtre à air"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__air_filter_pre_cleaner_id
+msgid "Filtre à air (pre-cleaner)"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__fuel_filter_id
+msgid "Filtre à carburant"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__fuel_filter_secondary_id
+msgid "Filtre à carburant (secondaire)"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__water_filter_id
+msgid "Filtre à eau"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__glycol_filter_id
+msgid "Filtre à glycol"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__oil_filter_id
+msgid "Filtre à huile"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__oil_qty_id
+msgid "Huile & Qté"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__installed_by
+msgid "Installé par"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model_terms:ir.ui.view,arch_db:e3k_volts_stock_custom.view_production_lot_form_inherited_volts
+msgid "Interventions"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model,name:e3k_volts_stock_custom.model_stock_production_lot
+msgid "Lot/Serial"
+msgstr "Lot/N° série"
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__alternator_model_id
+msgid "Modèle Altérnateur"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__model_number_engine
+msgid "Numéro de Modèle Moteur"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__serial_number_engine
+msgid "Numéro de série Moteur"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__pump_id
+msgid "Pompe"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model,name:e3k_volts_stock_custom.model_product_product
+msgid "Product"
+msgstr "Produit"
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model,name:e3k_volts_stock_custom.model_product_template
+msgid "Product Template"
+msgstr "Modèle de produit"
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__glycol_qty_id
+msgid "Qlycol & Qté"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__radiator_id
+msgid "Radiateur"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model,name:e3k_volts_stock_custom.model_sale_order
+msgid "Sales Order"
+msgstr "Bon de vente"
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_warehouse__e3k_shopify_out_type_id
+msgid "Shopify Out Type"
+msgstr "Type de sortie Shopify"
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model,name:e3k_volts_stock_custom.model_stock_valuation_layer
+msgid "Stock Valuation Layer"
+msgstr "Couche de valorisation d'inventaire"
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__alternator_serial_id
+msgid "Série Alternateur"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__thermostat_gasket_id
+msgid "Thermostat/Gasket"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model,name:e3k_volts_stock_custom.model_stock_picking
+msgid "Transfer"
+msgstr "Transfert"
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__fuel_type
+msgid "Type de carburant"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields,field_description:e3k_volts_stock_custom.field_stock_production_lot__kind_voltage
+msgid "Voltage AC"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model.fields.selection,name:e3k_volts_stock_custom.selection__stock_production_lot__installed_by__volts
+msgid "Volts Energies"
+msgstr ""
+
+#. module: e3k_volts_stock_custom
+#: model:ir.model,name:e3k_volts_stock_custom.model_stock_warehouse
+msgid "Warehouse"
+msgstr "Entrepôt"

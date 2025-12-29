@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_calendar_event_calendar_volts" model="ir.ui.view">
+        <field name="name">calendar.event.calendar.inherit.volts</field>
+        <field name="model">calendar.event</field>
+        <field name="inherit_id" ref="calendar.view_calendar_event_calendar"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='partner_id']" position="after">
+                <field name="task_id"/>
+            </xpath>
+            <xpath expr="//field[@name='partner_id']" position="attributes">
+                <attribute name="string">Client</attribute>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_calendar_event_form_inherited_volts" model="ir.ui.view">
+        <field name="name">calendar.event.form.inherit.volts</field>
+        <field name="model">calendar.event</field>
+        <field name="inherit_id" ref="calendar.view_calendar_event_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='user_id']" position="after">
+                <field name="project_id"/>
+                <field name="task_id" domain="[('project_id','=',project_id)]"/>
+                <field name="partner_id" string="Client"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_calendar_event_tree_inherited_volts" model="ir.ui.view">
+        <field name="name">calendar.event.tree.inherit.volts</field>
+        <field name="model">calendar.event</field>
+        <field name="inherit_id" ref="calendar.view_calendar_event_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='duration']" position="before">
+                <field name="project_id"/>
+                <field name="task_id"/>
+                <field name="partner_id" string="Client"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_calendar_event_search_inherited_volts" model="ir.ui.view">
+        <field name="name">calendar.event.search.inherit.volts</field>
+        <field name="model">calendar.event</field>
+        <field name="inherit_id" ref="calendar.view_calendar_event_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='responsible']" position="before">
+                <filter string="Tâche" name="task" domain="[]" context="{'group_by': 'task_id'}"/>
+                <filter string="Projet" name="project" domain="[]" context="{'group_by': 'project_id'}"/>
+                <filter string="Client" name="partner" domain="[]" context="{'group_by': 'partner_id'}"/>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

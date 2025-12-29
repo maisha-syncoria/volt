@@ -1,0 +1,648 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* e3k_l10n_ca
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 15.0+e-20220523\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-11-10 19:32+0000\n"
+"PO-Revision-Date: 2022-11-10 19:32+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: e3k_l10n_ca
+#: model:ir.model,name:e3k_l10n_ca.model_account_account
+msgid "Account"
+msgstr "Compte"
+
+#. module: e3k_l10n_ca
+#: model:ir.model,name:e3k_l10n_ca.model_account_chart_template
+msgid "Account Chart Template"
+msgstr "Modèle de plan comptable"
+
+#. module: e3k_l10n_ca
+#: model:ir.model.fields,field_description:e3k_l10n_ca.field_account_fiscal_position_account_template__account_dest_id
+msgid "Account Destination"
+msgstr "Compte de destination"
+
+#. module: e3k_l10n_ca
+#: model:ir.model.fields,field_description:e3k_l10n_ca.field_account_fiscal_position_account_template__account_src_id
+msgid "Account Source"
+msgstr "Source comptable"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1120en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1120en
+msgid "Account no.2"
+msgstr "Compte #2"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1122en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1122en
+msgid "Account no.2 - Outstanding payments"
+msgstr "Compte #2 - Paiement en circulation"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1121en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1121en
+msgid "Account no.2 - Outstanding receipts"
+msgstr "Compte #2 - Encaissement en circulation"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7800en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7800en
+msgid "Accounting & legal fees"
+msgstr "Frais comptables & judiciaires"
+
+#. module: e3k_l10n_ca
+#: model:ir.model,name:e3k_l10n_ca.model_account_fiscal_position_account_template
+msgid "Accounts Mapping Template of Fiscal Position"
+msgstr "Modèle de mappage des comptes de position fiscale"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2110en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2110en
+msgid "Accrued liabilities"
+msgstr "Frais courus"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1701en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1701en
+msgid "Accumulated depreciation - Building"
+msgstr "Amortissement cumulé - Bâtiment"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1631en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1631en
+msgid "Accumulated depreciation - Computer hardware"
+msgstr "Amortissement cumulé - Mat informat"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1621en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1621en
+msgid "Accumulated depreciation - Equipment & Tools"
+msgstr "Amort. cumulé -   Équip & Outils"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1611en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1611en
+msgid "Accumulated depreciation - Furniture & equipment"
+msgstr "Amort. Cumulé - Mobilier de bureau & matériel"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1601en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1601en
+msgid "Accumulated depreciation - Leasehold improvements"
+msgstr "Amort. Cumulé - Améliorations locatives"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1681en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1681en
+msgid "Accumulated depreciation - Vehicules"
+msgstr "Amortissement cumulé - Véhicules"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1720en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1720en
+msgid "Achalandage"
+msgstr ""
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_6200en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_6200en
+msgid "Advertising and promotion"
+msgstr "Publicité & promotions"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_9500en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_9500en
+msgid "Amortization"
+msgstr "Amortissement de l'exercice"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_8600en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_8600en
+msgid "Bad debt"
+msgstr "Créances irrécouvrables"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1250en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1250en
+msgid "Bad debt provisions"
+msgstr "Provision pour créances douteuses"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_9100en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_9100en
+msgid "Bank fees and interest"
+msgstr "Intérêt & frais bancaires"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2600en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2600en
+msgid "Bank loans"
+msgstr "Emprunts bancaires"
+
+#. module: e3k_l10n_ca
+#: model:ir.model.fields,help:e3k_l10n_ca.field_account_bank_statement_import_journal_creation__suspense_account_id
+#: model:ir.model.fields,help:e3k_l10n_ca.field_account_journal__suspense_account_id
+msgid ""
+"Bank statements transactions will be posted on the suspense account until "
+"the final reconciliation allowing finding the right account."
+msgstr ""
+"Les opérations de relevés bancaires seront comptabilisées sur le compte "
+"d'attente jusqu'au lettrage final permettant de retrouver le bon compte."
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7120en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7120en
+msgid "Benefits"
+msgstr "Avantages sociaux"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7110en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7110en
+msgid "Bonus"
+msgstr ""
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1700en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1700en
+msgid "Building"
+msgstr "Bâtiment"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1730en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1730en
+msgid "Business start-up costs"
+msgstr "Frais de constitution"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2340en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2340en
+msgid "CNESST payable"
+msgstr "CNESST à payer"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_6100en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_6100en
+msgid "Commissions"
+msgstr "Commissions sur ventes"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1630en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1630en
+msgid "Computer hardware"
+msgstr "Matériel informatique"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7500en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7500en
+msgid "Computer supplies"
+msgstr "Fourniture informatique"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2010en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2010en
+msgid "Credit card"
+msgstr "Carte de crédit"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2012en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2012en
+msgid "Credit card - Outstanding payments"
+msgstr "Carte de crédit - Paiement en circulation"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2011en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2011en
+msgid "Credit card - Outstanding receipts"
+msgstr "Carte de crédit - Encaissement en circulation"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_9200en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_9200en
+msgid "Credit card fees"
+msgstr "Frais de carte de crédit"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_5320en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_5320en
+msgid "Custom fees"
+msgstr "Frais de douane"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2320en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2320en
+msgid "DAS federal payable"
+msgstr "DAS fédérales à payer"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2330en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2330en
+msgid "DAS provincial payable"
+msgstr "DAS provinciales à payer"
+
+#. module: e3k_l10n_ca
+#: model:ir.model.fields,field_description:e3k_l10n_ca.field_account_bank_statement_import_journal_creation__default_account_id
+#: model:ir.model.fields,field_description:e3k_l10n_ca.field_account_journal__default_account_id
+msgid "Default Account"
+msgstr "Compte par défaut"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_5800en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_5800en
+msgid "Discount on purchases"
+msgstr "Remise sur achats"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_4200en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_4200en
+msgid "Discount on sales"
+msgstr "Escompte sur ventes"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_3900en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_3900en
+msgid "Dividends"
+msgstr "Dividendes"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_8850en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_8850en
+msgid "Donations"
+msgstr "Dons"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2700en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2700en
+msgid "Due to shareholder A"
+msgstr "Dû à l'actionnaire A"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2710en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2710en
+msgid "Due to shareholder B"
+msgstr "Dû à l'actionnaire B"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_6300en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_6300en
+msgid "Entertainment expenses"
+msgstr "Frais de représentation"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1620en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1620en
+msgid "Equipment & Tools"
+msgstr "Équipement & Outils"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2500en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2500en
+msgid "Federal tax payable and instalments"
+msgstr "Acomptes - Impôts sur les sociétés Fédéral"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_5310en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_5310en
+msgid "Freight"
+msgstr "Frais de transport"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7610en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7610en
+msgid "Fuel"
+msgstr "Essence"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1610en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1610en
+msgid "Furniture & equipment"
+msgstr "Mobilier de bureau & matériel"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_8100en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_8100en
+msgid "Gain/Loss on foreigh exchange"
+msgstr "Gain/Perte sur taux de change"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_4800en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_4800en
+msgid "Grant income"
+msgstr "Revenus de subvention"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2350en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2350en
+msgid "Group insurance payable"
+msgstr "Assurance groupe à payer"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1199en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1199en
+msgid "Import transit account Bank"
+msgstr "Compte transit import Compte bancaire"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1299en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1299en
+msgid "Import transit account CAP-CAR"
+msgstr "Compte transit import CAR-CAP"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_9600en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_9600en
+msgid "Income tax"
+msgstr "Impôts sur le revenu"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7330en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7330en
+msgid "Insurance"
+msgstr "Assurance"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_4700en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_4700en
+msgid "Interest income"
+msgstr "Revenu d'intérêts"
+
+#. module: e3k_l10n_ca
+#: model:ir.model.fields,field_description:e3k_l10n_ca.field_account_account_template__e3k_ca_chart
+msgid "Is e3k chart ?"
+msgstr "Charte compatable de e3k?"
+
+#. module: e3k_l10n_ca
+#: model:ir.model,name:e3k_l10n_ca.model_account_journal
+msgid "Journal"
+msgstr ""
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1800en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1800en
+msgid "Land"
+msgstr "Terrain"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1600en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1600en
+msgid "Leasehold improvements"
+msgstr "Améliorations locatives"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2020en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2020en
+msgid "Line of credit"
+msgstr "Marge de crédit"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_9110en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_9110en
+msgid "Line of credit fees"
+msgstr "Frais Marge de Crédit"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_9120en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_9120en
+msgid "Long-term loans interest"
+msgstr "Intérêt sur prêt à long terme"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7410en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7410en
+msgid "Mail & postage"
+msgstr "Courrier & frais postaux"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7640en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7640en
+msgid "Maintenance & Repairs rolling vehicle"
+msgstr "Entretien Rép. véhicule roulant"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_6400en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_6400en
+msgid "Marketing"
+msgstr "Frais marketing"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2610en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2610en
+msgid "Mortgage payable"
+msgstr "Hypothèque à payer"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_3600en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_3600en
+msgid "Net profit"
+msgstr "Bénéfice courant"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7400en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7400en
+msgid "Office expenses"
+msgstr "Frais de bureau"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_3100en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_3100en
+msgid "Ordinary shares"
+msgstr "Actions ordinaires"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_4900en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_4900en
+msgid "Other income"
+msgstr "Revenus divers"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_5300en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_5300en
+msgid "Other purchases"
+msgstr "Achats de fournitures diverses"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7190en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7190en
+msgid "Payroll management cost"
+msgstr "Frais service de paie"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_9130en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_9130en
+msgid "Penalty and interest"
+msgstr "Intérêt et pénalité non déductible"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7420en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7420en
+msgid "Phone & Internet"
+msgstr "Téléphone & Internet"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_3200en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_3200en
+msgid "Preferred shares"
+msgstr "Actions privilégiées"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2200en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2200en
+msgid "Prepaid sales / Deposits"
+msgstr "Ventes prépayées/Acomptes"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2510en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2510en
+msgid "Provincial tax payable and instalments"
+msgstr "Acomptes - Impôts sur les sociétés Provincial"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7300en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7300en
+msgid "Rent"
+msgstr "Loyer"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7310en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7310en
+msgid "Repair & maintenance"
+msgstr "Réparations & entretien"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_3500en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_3500en
+msgid "Retained earnings"
+msgstr "Bénéfices non répartis"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7630en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7630en
+msgid "Rolling stock rental"
+msgstr "Location materiel roulant"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7100en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7100en
+msgid "Salaries"
+msgstr "Salaires "
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2300en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2300en
+msgid "Salaries payable"
+msgstr "Salaires à payer"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1310en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1310en
+msgid "Shareholder advance"
+msgstr "Avance aux actionnaires"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_5500en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_5500en
+msgid "Shipping"
+msgstr "Frais d'expédition"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7350en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7350en
+msgid "Small tools"
+msgstr "Petits outils"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1500en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1500en
+msgid "Stock"
+msgstr ""
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1510en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1510en
+msgid "Stock transit"
+msgstr ""
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1520en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1520en
+msgid "Stock transit - Production"
+msgstr ""
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_5700en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_5700en
+msgid "Subcontrat"
+msgstr "Sous-contrats"
+
+#. module: e3k_l10n_ca
+#: model:ir.model.fields,field_description:e3k_l10n_ca.field_account_bank_statement_import_journal_creation__suspense_account_id
+#: model:ir.model.fields,field_description:e3k_l10n_ca.field_account_journal__suspense_account_id
+msgid "Suspense Account"
+msgstr "Compte d'attente"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_8500en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_8500en
+msgid "Taxes and permits"
+msgstr "Frais de licences et permis"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2490en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2490en
+msgid "Taxes payables/receivables"
+msgstr "TPS/TVQ à payer/à recevoir"
+
+#. module: e3k_l10n_ca
+#: model:ir.model,name:e3k_l10n_ca.model_account_account_template
+msgid "Templates for Accounts"
+msgstr "Modèles pour les comptes"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_4300en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_4300en
+msgid "Transportation revenue"
+msgstr "Produit de transport"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7600en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7600en
+msgid "Travelling expenses"
+msgstr "Frais de déplacement"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_2310en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_2310en
+msgid "Vacation payable"
+msgstr "Vacances à payer"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_5900en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_5900en
+msgid "Variation on inventory"
+msgstr "Variation d'inventaire"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7650en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7650en
+msgid "Vehicule registration"
+msgstr "Immatriculation matériel roulant"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_1680en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_1680en
+msgid "Vehicules"
+msgstr "Véhicules"
+
+#. module: e3k_l10n_ca
+#: model:account.account,name:e3k_l10n_ca.2_e3k_ca_chart_7360en
+#: model:account.account.template,name:e3k_l10n_ca.e3k_ca_chart_7360en
+msgid "Warehouse rental"
+msgstr "Location pour entrepôt"

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="report_invoice_volts" inherit_id="account.report_invoice_document">
+        <xpath expr="//div[@id='informations']" position="after">
+            <t t-set="data" t-value="o.get_task_id()"/>
+            <div class="row mt32 mb32" id="informations_actif" t-if="data">
+                <div t-if="data['name']" class="col-auto col-3 mw-100 mb-2">
+                    <strong>Nom:</strong>
+                    <p class="m-0" t-esc="data['name']"/>
+                </div>
+                <div t-if="data['product_id']" class="col-auto col-3 mw-100 mb-2">
+                    <strong>Article:</strong>
+                    <p class="m-0" t-esc="data['product_id']"/>
+                </div>
+                <div t-if="data['lot_id']" class="col-auto col-3 mw-100 mb-2">
+                    <strong>Actif:</strong>
+                    <p class="m-0" t-esc="data['lot_id']"/>
+                </div>
+                <div t-if="data['date_installation']" class="col-auto col-3 mw-100 mb-2">
+                    <strong>Date d'installation:</strong>
+                    <p class="m-0" t-esc="data['date_installation']"/>
+                </div>
+                <div t-if="data['date_last_maintenance']" class="col-auto col-3 mw-100 mb-2">
+                    <strong>Date dernier service:</strong>
+                    <p class="m-0" t-esc="data['date_last_maintenance']"/>
+                </div>
+            </div>
+
+            <h2 t-if="data and data['description']">Description</h2>
+            <div t-if="data and data['description']"><span t-esc="data['description']"/></div>
+        </xpath>
+    </template>
+    <template id="report_invoice_volts_default_reports" inherit_id="e3k_default_reports.report_invoice_baleco">
+        <xpath expr="//td[@name='account_invoice_line_code']/span" position="replace">
+            <span t-field="line.product_id.customer_code" t-options="{'widget': 'text'}"/>
+        </xpath>
+    </template>
+</odoo>
